@@ -14,4 +14,5 @@ Student Bot 5K is a web app that models an college registration system.  There a
 Below: a screenshot of the main administrator page showing all currently active courses
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506548140/Screenshot_from_2017-09-27_17-32-06_qttfeq.png)
 
-p2
+Below: a screenshot of the administrator's list of all registered students
+![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506548429/Screenshot_from_2017-09-27_17-39-35_xdo9lt.png)
