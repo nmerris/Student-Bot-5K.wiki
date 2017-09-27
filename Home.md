@@ -5,6 +5,8 @@ _Please note that Heroku can sometimes have an exceedingly slow response time at
 
 You are welcome to sign up as an admin or teacher.  If you create an admin account and use a real email address, you will be able to send yourself attendance and teacher evaluation emails.  If you don't feel like creating any accounts, you can just log in as admin/pass or teacher/pass.  Feel free to play around, all I ask is that you do not delete too many courses, because that will make the app less interesting to other folks who view it.
 
+***
+
 Student Bot 5K is a web app that models an college registration system.  There are three basic roles in this app.  Each is briefly described here, but please browse the rest of my wiki for more details.
 * Admins can do a variety of things such as adding courses, assigning teachers, reviewing teacher evaluations, etc.
 * Teachers can register students in their classes, take attendance, send real emails to an admin, etc.
