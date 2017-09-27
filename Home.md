@@ -1,10 +1,9 @@
 # Welcome to the Student-Bot-5K wiki!
+Student Bot 5K is my final project for my Java web developer boot camp.  It was my honor to have been elected as the project manager for this week long 5 member collaborative effort.  My team exceeded the specifications set for us, and delivered a final product that we are all proud of.
 ## [Experience this app live on Heroku](https://student-bot-5000.herokuapp.com/)
 _Please note that Heroku can sometimes have an exceedingly slow response time at first, so if the welcome page doesn't load on the first try, it should on the second try.  After it 'wakes up' the pages should respond well._
 
 You are welcome to sign up as an admin or teacher.  If you create an admin account and use a real email address, you will be able to send yourself attendance and teacher evaluation emails.  If you don't feel like creating any accounts, you can just log in as admin/pass or teacher/pass.  Feel free to play around, all I ask is that you do not delete too many courses, because that will make the app less interesting to other folks who view it.
-
-Student Bot 5K is my final project for my Java web developer boot camp.  It was my honor to have been elected as the project manager for this week long 5 member collaborative effort.  My team exceeded the specifications set for us, and delivered a final product that we are all proud of.
 
 Student Bot 5K is a web app that models an college registration system.  There are three basic roles in this app.  Each is briefly described here, but please browse the rest of my wiki for more details.
 * Admins can do a variety of things such as adding courses, assigning teachers, reviewing teacher evaluations, etc.
