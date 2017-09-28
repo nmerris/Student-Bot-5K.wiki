@@ -15,7 +15,7 @@ If someone contacts the college and wants to know more information about a speci
 An admin can create a new course by specifying a Course Registration Number (CRN), name, and a start and end date.  An existing teacher must be assigned to the course.  The Course can be edited later, or deleted.  Deleted courses stay in the database and are marked with a 'deleted' flag, so a record of all previously active courses can be viewed.  After a teacher is assigned to a course, the course will be appear in that teacher's home page after they log in.
 
 ## Copy an existing course
-Frequently the same course is offered on different dates with possibly different teachers.  This system provides a convenient way for an admin to copy an existing course: the name and CRN number is preserved, but the dates and teacher may be changed.  The copied course is treated as a separate record in the database.
+Frequently the same course may be offered on different dates with possibly different teachers.  This system provides a convenient way for an admin to copy an existing course: the name and CRN number is preserved, but the dates and teacher may be changed.  The copied course is treated as a separate record in the database.
 
 ## Teacher evaluations, student list, inactive courses
 * An admin can view a list of all evaluations for each _teacher_.  Note evaluations can also be viewed for each _course_ from the master course list.
