@@ -20,4 +20,4 @@ Frequently the same course is offered on different dates with possibly different
 ## Teacher evaluations, student list, inactive courses
 * An admin can view a list of all evaluations for each _teacher_.  Note evaluations can also be viewed for each _course_ from the master course list.
 * An admin can also view a list of all students, and view which courses each student is registered in.
-* A list of inactive courses can also be viewed.
+* A list of inactive courses is available.
