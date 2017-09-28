@@ -1,0 +1,4 @@
+Thymeleaf was used throughout the application to provide dynamic HTML content.  Thymeleaf syntax can be tricky, but once you get the hang of it, it is a very powerful tool.  In order to implement the attendance page, I wrapped a `List<Attendance>` in a wrapper class.  This was the easiest way for me to handle a variable length of Attendance objects with variable numbers of students.  I am sure there are other ways to do this, but it worked well for me.  Thymeleaf provides you with an iteration index in it's th:each loop, and I used that to keep track which student was associated with each radio button.  The selected date (that the teacher is taking attendance for) is passed back to the TeacherController post route as a RequestParameter.
+
+Below: the HTML form the teacher uses to take attendance for a single course for a single day
+![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506612670/Screenshot_from_2017-09-28_11-30-20_ztsbou.png)
