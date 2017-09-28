@@ -3,7 +3,7 @@ Student Bot 5K is my final project for my Java web developer boot camp.  It was 
 ## [Experience this app live on Heroku](https://student-bot-5000.herokuapp.com/)
 _Please note that Heroku can sometimes have an exceedingly slow response time at first, so if the welcome page doesn't load on the first try, it should on the second try.  After it 'wakes up' the pages should respond well._
 
-You are welcome to sign up as an admin or teacher.  If you create an admin account and use a real email address, you will be able to send yourself attendance and teacher evaluation emails.  If you don't feel like creating any accounts, you can just log in as admin/pass or teacher/pass.  Feel free to play around, all I ask is that you do not delete too many courses, because that will make the app less interesting to other folks who view it.
+You are welcome to sign up as an admin or teacher.  If you create an admin account and use a real email address, you will be able to send yourself attendance and teacher evaluation emails.  If you don't feel like creating any accounts, **you can just log in as admin/pass or teacher/pass**.  Feel free to play around, all I ask is that you do not delete too many courses, because that will make the app less interesting to other folks who view it.
 
 ***
 
