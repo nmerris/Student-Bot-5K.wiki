@@ -17,7 +17,7 @@ An admin can create a new course by specifying a Course Registration Number (CRN
 ## Copy an existing course
 Frequently the same course is offered on different dates with possibly different teachers.  This system provides a convenient way for an admin to copy an existing course: the name and CRN number is preserved, but the dates and teacher may be changed.  The copied course is treated as a separate record in the database.
 
-## Teacher evaluations, student List, inactive courses
+## Teacher evaluations, student list, inactive courses
 * An admin can view a list of all evaluations for each _teacher_.  Note evaluations can also be viewed for each _course_.
 * An admin can also view a list of all students, and view which courses each student is registered in.
 * A list of inactive courses can also be viewed.
