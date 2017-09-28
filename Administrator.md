@@ -15,7 +15,7 @@ Below: confirmation dialog after logging an info request from an existing studen
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506602447/Screenshot_from_2017-09-28_08-38-28_rs38qi.png)
 
 ## Add a new course
-An admin can create a new course by specifying a Course Registration Number (CRN), name, and a start and end date.  An existing teacher must be assigned to the course.  The Course can be edited later, or deleted.  Deleted courses stay in the database and are marked with a 'deleted' flag, so a record of all previously active courses can be viewed.  After a teacher is assigned to a course, the course will be appear in that teacher's home page after they log in.
+An admin can create a new course by specifying a Course Registration Number (CRN), name, and a start and end date.  An existing teacher must be assigned to the course.  The Course can be edited later, or deleted.  Deleted courses stay in the database and are marked with a 'deleted' flag, so a record of all previously active courses can be viewed.  After a teacher is assigned to a course, the course will appear in that teacher's home page after they log in.
 
 ## Copy an existing course
 Frequently the same course may be offered on different dates with possibly different teachers.  This system provides a convenient way for an admin to copy an existing course: the name and CRN number is preserved, but the dates and teacher may be changed.  The copied course is treated as a separate record in the database.
