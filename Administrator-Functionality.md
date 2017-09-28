@@ -1,5 +1,5 @@
 ## Master Course List
-An admin is presented with a list of all currently active courses after logging in.  This master table allows the admin to easily access important information with a single mouse click:
+An admin is presented with a list of all currently active courses after logging in.  This summary table allows the admin to easily access important information with a single mouse click:
 * Details about each course
 * Number of students registered, and each student's details
 * Number of student evaluations and a summary table of all evals for each course
