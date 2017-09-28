@@ -6,3 +6,8 @@ Project specifications required that students should be able to register themsel
 
 Below: confirmation dialog after a new student registers for Java 101
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506602030/Screenshot_from_2017-09-28_08-33-14_uxlscl.png)
+
+#### Take attendance
+
+Below: attendance form for teacher Teddy Roosevelt's 4 day Safari Basics course
+![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506602984/Screenshot_from_2017-09-28_08-49-06_pm6ckk.png)
