@@ -8,6 +8,10 @@ Below: confirmation dialog after a new student registers for Java 101
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506602030/Screenshot_from_2017-09-28_08-33-14_uxlscl.png)
 
 #### Take attendance
+A teacher can take attendance for every student for every day for each of their classes.  The 'Present' radio button is checked by default, to make it more convenient for the teacher.
 
 Below: attendance form for teacher Teddy Roosevelt's 4 day Safari Basics course
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506602984/Screenshot_from_2017-09-28_08-49-06_pm6ckk.png)
+
+#### Send attendance and evaluation details
+A teacher can send a summary (in CSV file format) of the attendance and course evaluation details to any admin in the system.  This actually sends a real email with a CSV attachment to the email address of the admin selected.
