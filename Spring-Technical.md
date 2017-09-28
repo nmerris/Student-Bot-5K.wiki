@@ -6,3 +6,10 @@ Basic authentication based security has been implemented, which prevents a stude
 
 Below: the SecurityConfiguration class
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506613631/Screenshot_from_2017-09-28_11-46-26_qjvpht.png)
+
+#### Email Service
+`it.ozimov.springboot.mail.service.EmailService` is used to send emails from the TeacherController.  Two methods were written to construct email attachements: one to create a CSV file of attendances for a particular class, the other similarly to create a CSV file for evaluations for a given teacher.  Another method sends the email to whatever administrator was selected in the send email HTML form.
+
+Below: the method that creates and returns an `EmailAttachment` containing student attendance data
+![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506614186/Screenshot_from_2017-09-28_11-55-42_l48bub.png)
+
