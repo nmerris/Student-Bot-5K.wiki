@@ -11,7 +11,7 @@ Note that the student evaluations for each course are anonymous.. not even the d
 #### Log information request
 If someone contacts the college and wants to know more information about a specific course, an admin can log this.  The log contains contact info about the incoming request, and if the request comes from an existing student, the log can be tied to that student.  Each log can be edited and/or deleted.  A summary table of all logs for a single course is available.
 
-Below: confirmation page after logging an info request from an existing student
+Below: confirmation dialog after logging an info request from an existing student
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506602447/Screenshot_from_2017-09-28_08-38-28_rs38qi.png)
 
 ## Add a new course
