@@ -13,3 +13,5 @@ Below: the SecurityConfiguration class
 Below: the method that creates and returns an `EmailAttachment` containing student attendance data
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506614186/Screenshot_from_2017-09-28_11-55-42_l48bub.png)
 
+Below: the method that sends the email
+![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506614498/Screenshot_from_2017-09-28_12-00-51_axforl.png)
