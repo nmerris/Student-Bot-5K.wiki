@@ -17,3 +17,6 @@ Below: a screenshot of the main administrator page showing all currently active 
 
 Below: a screenshot of the administrator's list of all registered students
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506548429/Screenshot_from_2017-09-27_17-39-35_xdo9lt.png)
+
+Below: a screenshot of all the courses currently being taught by teacher Teddy Roosevelt
+![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506597223/Screenshot_from_2017-09-28_07-13-02_obmjyx.png)
